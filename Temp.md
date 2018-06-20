@@ -1,1 +1,1 @@
-This is a temp page
+This is a temp page.  It links to both [the GDPR page](GDPR) and [the Home page](Home)
