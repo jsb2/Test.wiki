@@ -1,1 +1,1 @@
-This page links to the [Home Page](Test)
+This page links to the [Temp Page](Temp)
